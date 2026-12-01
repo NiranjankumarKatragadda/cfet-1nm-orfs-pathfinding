@@ -24,6 +24,8 @@ An experimental **1 nm-class pathfinding physical design platform** (`platforms/
 
 ## Reference Run: `ibex_top` (`40 µm × 40 µm` Die)
 
+![ibex_top cfet_1nm KLayout Layout](docs/ibex_top_cfet_1nm_klayout.png)
+
 Initial `80 µm × 80 µm` floorplan runs hit memory limits inside a `7.6 GiB` WSL2 environment (`7.54 GiB` peak RSS). Switching to a compact **`40 µm × 40 µm` die** and single-threaded execution (`OPENROAD_THREADS=1`) completed all ORFS stages from `1_synth` through `6_report`.
 
 ### Signoff & PPA Summary

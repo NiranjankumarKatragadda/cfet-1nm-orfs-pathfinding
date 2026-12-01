@@ -53,3 +53,8 @@ OMP_NUM_THREADS=1 OPENROAD_THREADS=1 setsid \
   make PLATFORM=cfet_1nm DESIGN_CONFIG=designs/cfet_1nm/ibex/config.mk \
   LEC_CHECK=0 EQUIVALENCE_CHECK=0 GDS_ALLOW_EMPTY='.*' finish \
   > ibex_top_cfet_1nm.log 2>&1 < /dev/null &
+## Signoff Artifacts (`ibex_top`)
+
+* [KLayout Layout Render](docs/ibex_top_cfet_1nm_klayout.png)
+* [Finish Signoff Report (`6_finish.rpt`)](docs/ibex_top_6_finish.rpt)
+* [KLayout DRC Database (`6_final_klayout_drc.lyrdb`)](docs/ibex_top_6_final_klayout_drc.lyrdb) — 43 spacing markers (42 `M3.S.1`, 1 `M4.S.1`)

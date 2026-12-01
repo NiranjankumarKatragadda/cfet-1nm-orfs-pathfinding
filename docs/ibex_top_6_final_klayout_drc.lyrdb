@@ -1,0 +1,602 @@
+<?xml version="1.0" encoding="utf-8"?>
+<report-database>
+ <description>1nm CFET Signoff DRC Report</description>
+ <original-file/>
+ <generator>drc: script='platforms/cfet_1nm/KLayout/cfet_1nm.drc'</generator>
+ <top-cell>ibex_top</top-cell>
+ <tags>
+ </tags>
+ <categories>
+  <category>
+   <name>M1.W.1</name>
+   <description>M1 minimum width &lt; 6 nm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M2.W.1</name>
+   <description>M2 minimum width &lt; 7.5 nm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M3.W.1</name>
+   <description>M3 minimum width &lt; 6 nm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M4.W.1</name>
+   <description>M4 minimum width &lt; 8 nm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M5.W.1</name>
+   <description>M5 minimum width &lt; 8 nm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M1.S.1</name>
+   <description>M1 minimum spacing &lt; 2.5 nm (excl. 1-DBU jog)</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M2.S.1</name>
+   <description>M2 minimum spacing &lt; 3 nm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M3.S.1</name>
+   <description>M3 minimum spacing &lt; 2.5 nm (excl. 1-DBU jog)</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M4.S.1</name>
+   <description>M4 minimum spacing &lt; 3 nm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M5.S.1</name>
+   <description>M5 minimum spacing &lt; 8 nm</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V1.E.1</name>
+   <description>V1 not enclosed by M1</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V1.E.2</name>
+   <description>V1 not enclosed by M2</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V2.E.1</name>
+   <description>V2 not enclosed by M2</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V2.E.2</name>
+   <description>V2 not enclosed by M3</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V3.E.1</name>
+   <description>V3 not enclosed by M3</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V3.E.2</name>
+   <description>V3 not enclosed by M4</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V4.E.1</name>
+   <description>V4 not enclosed by M4</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>V4.E.2</name>
+   <description>V4 not enclosed by M5</description>
+   <categories>
+   </categories>
+  </category>
+ </categories>
+ <cells>
+  <cell>
+   <name>ibex_top</name>
+   <variant/>
+   <references>
+   </references>
+  </cell>
+ </cells>
+ <items>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (62.97,63.963;62.972,63.963)|(62.972,63.965;62.97,63.965)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (54.186,54.267;54.188,54.267)|(54.188,54.269;54.186,54.269)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (66.954,63.579;66.956,63.579)|(66.956,63.581;66.954,63.581)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (54.196,54.267;54.198,54.267)|(54.198,54.269;54.196,54.269)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (66.964,63.579;66.966,63.579)|(66.966,63.581;66.964,63.581)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (55.506,52.827;55.508,52.827)|(55.508,52.829;55.506,52.829)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (55.516,52.827;55.518,52.827)|(55.518,52.829;55.516,52.829)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (41.586,59.619;41.588,59.619)|(41.588,59.62;41.586,59.62)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (41.97,55.419;41.972,55.419)|(41.972,55.421;41.97,55.421)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (54.508,52.443;54.51,52.443)|(54.51,52.445;54.508,52.445)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (41.98,55.419;41.982,55.419)|(41.982,55.421;41.98,55.421)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (35.178,68.467;35.18,68.467)|(35.18,68.469;35.178,68.469)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (37.482,63.379;37.484,63.379)|(37.484,63.381;37.482,63.381)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (5.37,23.084;5.372,23.084)|(5.372,23.085;5.37,23.085)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (29.538,50.331;29.54,50.331)|(29.54,50.333;29.538,50.333)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (29.548,50.331;29.55,50.331)|(29.55,50.333;29.548,50.333)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (44.812,52.515;44.814,52.515)|(44.814,52.516;44.812,52.516)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (54.58,48.691;54.582,48.691)|(54.582,48.693;54.58,48.693)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (39.22,48.891;39.222,48.891)|(39.222,48.893;39.22,48.893)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (37.492,63.379;37.494,63.379)|(37.494,63.381;37.492,63.381)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (32.394,49.179;32.396,49.179)|(32.396,49.181;32.394,49.181)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (62.98,63.963;62.982,63.963)|(62.982,63.965;62.98,63.965)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (35.188,68.467;35.19,68.467)|(35.19,68.469;35.188,68.469)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (62.764,53.595;62.766,53.595)|(62.766,53.597;62.764,53.597)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (37.036,54.835;37.038,54.835)|(37.038,54.837;37.036,54.837)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (42.82,45.219;42.822,45.219)|(42.822,45.22;42.82,45.22)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (62.754,53.595;62.756,53.595)|(62.756,53.597;62.754,53.597)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (54.498,52.443;54.5,52.443)|(54.5,52.445;54.498,52.445)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (32.404,49.179;32.406,49.179)|(32.406,49.181;32.404,49.181)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (40.132,45.627;40.134,45.627)|(40.134,45.629;40.132,45.629)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (40.122,45.627;40.124,45.627)|(40.124,45.629;40.122,45.629)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (49.66,53.883;49.662,53.883)|(49.662,53.885;49.66,53.885)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (37.026,54.835;37.028,54.835)|(37.028,54.837;37.026,54.837)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (39.21,48.891;39.212,48.891)|(39.212,48.893;39.21,48.893)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (49.65,53.883;49.652,53.883)|(49.652,53.885;49.65,53.885)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (40.612,50.619;40.614,50.619)|(40.614,50.621;40.612,50.621)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (41.778,54.067;41.78,54.067)|(41.78,54.069;41.778,54.069)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (40.602,50.619;40.604,50.619)|(40.604,50.621;40.602,50.621)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (54.57,48.691;54.572,48.691)|(54.572,48.693;54.57,48.693)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (41.788,54.067;41.79,54.067)|(41.79,54.069;41.788,54.069)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (44.044,53.499;44.046,53.499)|(44.046,53.501;44.044,53.501)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M3.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (44.034,53.499;44.036,53.499)|(44.036,53.501;44.034,53.501)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>'M4.S.1'</category>
+   <cell>ibex_top</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <image/>
+   <values>
+    <value>edge-pair: (42.009,63.232;42.009,63.248)|(42.007,63.248;42.007,63.232)</value>
+   </values>
+  </item>
+ </items>
+</report-database>

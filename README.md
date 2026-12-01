@@ -62,3 +62,13 @@ OMP_NUM_THREADS=1 OPENROAD_THREADS=1 setsid \
 
 * **42 `M3.S.1` markers:** `2.00 nm` (`0.002 µm`) horizontal edge-pairs with `1.00–2.00 nm` spacing on `M3` (`30/0`).
 * **1 `M4.S.1` marker:** `2.00 nm` (`0.002 µm`) spacing at `(42.008, 63.240)` (`x = 42.007..42.009, y = 63.232..63.248`) adjacent to `VIA_VIA45` on `M4` (`40/0`).
+### Signoff PPA Summary (`6_finish.rpt`)
+
+| Metric | Value | Notes / Limit |
+| :--- | :--- | :--- |
+| Setup WNS / TNS (`max`) | `0.00` / `0.00` | `0` setup violations; worst slack `95.13` (`data_rvalid_i` -> `debug_stall_o`) |
+| Hold Slack (`min`) | `188.65` | `0` hold violations (`instr_rvalid_i` -> `debug_stall_o`) |
+| `core_clock` `period_min` / `fmax` | `214.87` / `4654.04` | No `reg to reg` paths reported in run |
+| Max Slew / Cap / Fanout Violations | `11` / `2` / `0` | Worst slew `-10.35` (`154.35` vs `144.00`); worst cap `-0.33` (`8.40` vs `8.06`) |
+| Total Power | `3.01e-03 W` | `7.87e-04 W` internal (`26.2%`), `2.22e-03 W` switching (`73.8%`), `6.48e-07 W` leakage |
+| Sequential / Combinational Power | `1.28e-04 W` / `2.88e-03 W` | `4.3%` sequential, `95.7%` combinational |

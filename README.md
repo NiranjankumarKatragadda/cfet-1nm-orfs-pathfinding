@@ -58,3 +58,7 @@ OMP_NUM_THREADS=1 OPENROAD_THREADS=1 setsid \
 * [KLayout Layout Render](docs/ibex_top_cfet_1nm_klayout.png)
 * [Finish Signoff Report (`6_finish.rpt`)](docs/ibex_top_6_finish.rpt)
 * [KLayout DRC Database (`6_final_klayout_drc.lyrdb`)](docs/ibex_top_6_final_klayout_drc.lyrdb) — 43 spacing markers (42 `M3.S.1`, 1 `M4.S.1`)
+### DRC & Pathfinding Notes (`DBU = 0.5 nm`)
+
+* **42 `M3.S.1` markers:** `2.00 nm` (`0.002 µm`) horizontal edge-pairs with `1.00–2.00 nm` spacing on `M3` (`30/0`).
+* **1 `M4.S.1` marker:** `2.00 nm` (`0.002 µm`) spacing at `(42.008, 63.240)` (`x = 42.007..42.009, y = 63.232..63.248`) adjacent to `VIA_VIA45` on `M4` (`40/0`).

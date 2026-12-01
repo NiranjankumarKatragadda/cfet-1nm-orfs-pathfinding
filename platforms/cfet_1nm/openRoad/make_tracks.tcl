@@ -1,0 +1,15 @@
+make_tracks Pad -x_offset 0.0385 -x_pitch 0.0265 -y_offset 0.0385 -y_pitch 0.0265
+make_tracks M9 -x_offset 0.0385 -x_pitch 0.0265 -y_offset 0.0385 -y_pitch 0.0265
+make_tracks M8 -x_offset 0.0385 -x_pitch 0.0265 -y_offset 0.0385 -y_pitch 0.0265
+make_tracks M7 -x_offset 0.0055 -x_pitch 0.0215 -y_offset 0.0055 -y_pitch 0.0215
+make_tracks M6 -x_offset 0.0040 -x_pitch 0.0160 -y_offset 0.0055 -y_pitch 0.0215
+make_tracks M5 -x_offset 0.0040 -x_pitch 0.0160 -y_offset 0.0040 -y_pitch 0.0160
+make_tracks M4 -x_offset 0.0030 -x_pitch 0.0120 -y_offset 0.0040 -y_pitch 0.0160
+make_tracks M3 -x_offset 0.0000 -x_pitch 0.0120 -y_offset 0.0030 -y_pitch 0.0120
+make_tracks M2 -x_offset 0.0000 -x_pitch 0.0120 -y_offset 0.0150 -y_pitch 0.0900
+make_tracks M2 -x_offset 0.0000 -x_pitch 0.0120 -y_offset 0.0270 -y_pitch 0.0900
+make_tracks M2 -x_offset 0.0000 -x_pitch 0.0120 -y_offset 0.0390 -y_pitch 0.0900
+make_tracks M2 -x_offset 0.0000 -x_pitch 0.0120 -y_offset 0.0510 -y_pitch 0.0900
+make_tracks M2 -x_offset 0.0000 -x_pitch 0.0120 -y_offset 0.0630 -y_pitch 0.0900
+make_tracks M2 -x_offset 0.0000 -x_pitch 0.0120 -y_offset 0.0750 -y_pitch 0.0900
+make_tracks M1 -x_offset 0.0000 -x_pitch 0.0120 -y_offset 0.0000 -y_pitch 0.0120

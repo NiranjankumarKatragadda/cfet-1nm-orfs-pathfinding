@@ -1,0 +1,27 @@
+# Large EDA binary/database/layout/parasitic build outputs
+*.odb
+*.def
+*.gds
+*.gds.gz
+*.spef
+*.v
+*.sdf
+*.db
+*.lef.bak
+
+# Execution logs and temporary run files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+maze.log
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]

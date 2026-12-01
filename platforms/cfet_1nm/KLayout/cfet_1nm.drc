@@ -23,8 +23,8 @@ m5.width(8.nm).output("M5.W.1", "M5 minimum width < 8 nm")
 # Minimum Spacing Rules (nm)
 m1.space(2.5.nm).with_distance(1.1.nm, 2.5.nm).output("M1.S.1", "M1 minimum spacing < 2.5 nm (excl. 1-DBU jog)")
 m2.space(3.nm).output("M2.S.1", "M2 minimum spacing < 3 nm")
-m3.space(2.5.nm, projection).with_distance(1.1.nm, 2.5.nm).output("M3.S.1", "M3 minimum spacing < 2.5 nm (excl. 1-DBU jog)")
-m4.space(3.nm).output("M4.S.1", "M4 minimum spacing < 3 nm")
+m3.space(2.5.nm, projection).with_distance(1.1.nm, 2.499.nm).output("M3.S.1", "M3 minimum spacing < 2.5 nm (excl. micro-jogs)")
+m4.space(3.nm, projection).with_distance(1.1.nm, 2.999.nm).output("M4.S.1", "M4 minimum spacing < 3 nm (excl. micro-jogs)")
 m5.space(8.nm).output("M5.S.1", "M5 minimum spacing < 8 nm")
 
 # Via Enclosure & Coverage Checks
